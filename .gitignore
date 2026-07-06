@@ -1,0 +1,9 @@
+# Local Claude Code / editor settings
+.claude/settings.local.json
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+*.tmp
